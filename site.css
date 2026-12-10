@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
-@font-face{font-family:'BankGothic Md BT';src:url('BankGothicMdBT.woff2') format('woff2'),url('BankGothicMdBT.ttf') format('truetype');font-display:swap}
 :root{--gold:#d4af37;--bg:#090909;--surface:#111;--text:#fff;--muted:#aaa59b;--line:rgba(255,255,255,.12)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Poppins,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
 .site-header{position:fixed;z-index:1000;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:22px 7%;transition:.3s ease}.site-header.scrolled{background:rgba(8,8,8,.94);backdrop-filter:blur(16px);padding:14px 7%;border-bottom:1px solid var(--line)}
